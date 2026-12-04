@@ -94,6 +94,17 @@
       font-size: 0.95rem;
     }
     iframe { width: 100%; height: 100%; border: 0; }
+    .yt-shield {
+      position: absolute;
+      z-index: 2;
+      background: transparent;
+    }
+    .yt-shield-top {
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 56px;
+    }
     footer { padding: 8px 20px 0; font-size: 0.8rem; text-align: center; }
   </style>
 </head>
@@ -101,7 +112,7 @@
   <header>
     <h1>金研儿熱身跟練</h1>
     <p class="meta">金研儿教 · 粗人跟做 · Safari 頁內播放</p>
-    <p class="lead">用 Safari 開此頁，點播放就會在頁面裡用官方播放器播，不會跳去 YouTube app。每段都從熱身／體態調整時段開始。</p>
+    <p class="lead">用 Safari 開此頁，點播放後會喺頁面入面用官方播放器播。已加上防止跳去 YouTube app 的設定。每段都從熱身／體態調整時段開始。</p>
   </header>
   <nav>
     <a href="#legs">腿／下肢</a>
@@ -113,20 +124,20 @@
 <article>
 <h3>下肢功能性 · 第1期</h3>
 <p class="cap">之後先做澤奇深蹲（40:09）。金研儿教，粗人跟做。整段用墊子；松解後段有綠色彈力帶。</p>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=675&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 松解"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 11:15–14:25</span></button><h4>松解</h4><p class="detail">鬆開緊張代償肌群，針對小腿代償、前腳掌無力同脛骨前肌。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=1292&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 金研儿式放鬆（坐姿髖部下壓，兩側）"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 21:32–約31:02</span></button><h4>金研儿式放鬆（坐姿髖部下壓，兩側）</h4><p class="detail">打開髖部間隙，調整骨盆。口頭數：4個、9個，再做另一側。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=1904&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 坐姿控制大腳趾 + 身體前傾"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 31:44–32:31</span></button><h4>坐姿控制大腳趾 + 身體前傾</h4><p class="detail">仍係金研儿式放鬆段。控制大腳趾望向自己。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=1997&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 站姿俯身復查"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 33:17–34:46</span></button><h4>站姿俯身復查</h4><p class="detail">放鬆後再俯身，對照體態會否好一點。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=2132&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 深蹲體感復查"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 35:32–35:47</span></button><h4>深蹲體感復查</h4><p class="detail">感受放鬆後嘅分別；唔係後面嘅澤奇深蹲。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=2174&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 蝎子擺尾"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 36:14–約38:29</span></button><h4>蝎子擺尾</h4><p class="detail">拉伸脊柱胸椎，放鬆腰背深層；有助深蹲。兩面都做。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=2382&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 深蹲重心復查"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 39:42</span></button><h4>深蹲重心復查</h4><p class="detail">蝎子擺尾後重心「真唔同咗」。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=675&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 松解"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 11:15–14:25</span></button><h4>松解</h4><p class="detail">鬆開緊張代償肌群，針對小腿代償、前腳掌無力同脛骨前肌。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=1292&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 金研儿式放鬆（坐姿髖部下壓，兩側）"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 21:32–約31:02</span></button><h4>金研儿式放鬆（坐姿髖部下壓，兩側）</h4><p class="detail">打開髖部間隙，調整骨盆。口頭數：4個、9個，再做另一側。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=1904&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 坐姿控制大腳趾 + 身體前傾"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 31:44–32:31</span></button><h4>坐姿控制大腳趾 + 身體前傾</h4><p class="detail">仍係金研儿式放鬆段。控制大腳趾望向自己。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=1997&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 站姿俯身復查"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 33:17–34:46</span></button><h4>站姿俯身復查</h4><p class="detail">放鬆後再俯身，對照體態會否好一點。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=2132&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 深蹲體感復查"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 35:32–35:47</span></button><h4>深蹲體感復查</h4><p class="detail">感受放鬆後嘅分別；唔係後面嘅澤奇深蹲。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=2174&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 蝎子擺尾"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 36:14–約38:29</span></button><h4>蝎子擺尾</h4><p class="detail">拉伸脊柱胸椎，放鬆腰背深層；有助深蹲。兩面都做。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/xKQcygyZ8uY?start=2382&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 深蹲重心復查"><img src="https://i.ytimg.com/vi/xKQcygyZ8uY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 39:42</span></button><h4>深蹲重心復查</h4><p class="detail">蝎子擺尾後重心「真唔同咗」。</p></div>
 </article>
 <article>
 <h3>沉浸式第1期 · 畫面係練腿</h3>
 <p class="cap">YouTube 標題寫練背，議程係功能性訓練—腿部訓練。整段 overlay 係研儿式放鬆；11:20 完嘅時候主練都未開始。議程：放鬆髂腰肌同髂脛束，增加髖關節活動度。</p>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/6ayrd_7t7O8?start=67&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 站姿檢查腳嘅朝向 + 俯身／單腿激活"><img src="https://i.ytimg.com/vi/6ayrd_7t7O8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 1:07–4:16</span></button><h4>站姿檢查腳嘅朝向 + 俯身／單腿激活</h4><p class="detail">內收肌發力、髖關節穩定；用大轉子帶骨盆過來。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/6ayrd_7t7O8?start=281&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 仰臥彈力圈拉開／打開"><img src="https://i.ytimg.com/vi/6ayrd_7t7O8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 4:41–9:50</span></button><h4>仰臥彈力圈拉開／打開</h4><p class="detail">橙色迷你彈力圈套腳。口頭「嚟5個打開」。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/6ayrd_7t7O8?start=600&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 靠牆調整多裂肌排列 + 胸廓靠牆"><img src="https://i.ytimg.com/vi/6ayrd_7t7O8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 10:00–11:20</span></button><h4>靠牆調整多裂肌排列 + 胸廓靠牆</h4><p class="detail">只有胸廓靠牆。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/6ayrd_7t7O8?start=67&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 站姿檢查腳嘅朝向 + 俯身／單腿激活"><img src="https://i.ytimg.com/vi/6ayrd_7t7O8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 1:07–4:16</span></button><h4>站姿檢查腳嘅朝向 + 俯身／單腿激活</h4><p class="detail">內收肌發力、髖關節穩定；用大轉子帶骨盆過來。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/6ayrd_7t7O8?start=281&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 仰臥彈力圈拉開／打開"><img src="https://i.ytimg.com/vi/6ayrd_7t7O8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 4:41–9:50</span></button><h4>仰臥彈力圈拉開／打開</h4><p class="detail">橙色迷你彈力圈套腳。口頭「嚟5個打開」。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/6ayrd_7t7O8?start=600&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 靠牆調整多裂肌排列 + 胸廓靠牆"><img src="https://i.ytimg.com/vi/6ayrd_7t7O8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 10:00–11:20</span></button><h4>靠牆調整多裂肌排列 + 胸廓靠牆</h4><p class="detail">只有胸廓靠牆。</p></div>
 </article>
 </section>
 <section id="back" class="part">
@@ -134,14 +145,14 @@
 <article>
 <h3>高低肩與背部發力 · 第2期</h3>
 <p class="cap">之後先做研儿式大鵬展翅（7:45）。金研儿教，靠白牆做。議程：動態鬆解胸肌與後鋸肌，糽正高低肩及肩胛不穩。</p>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/TrQSJXYxAO0?start=125&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 壁虎伸展"><img src="https://i.ytimg.com/vi/TrQSJXYxAO0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 2:05–4:05</span></button><h4>壁虎伸展</h4><p class="detail">前鋸肌、後鋸肌。雙手靠牆，呼吸，保持接觸。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/TrQSJXYxAO0?start=250&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 單側側旋翻肘"><img src="https://i.ytimg.com/vi/TrQSJXYxAO0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 4:10–7:30</span></button><h4>單側側旋翻肘</h4><p class="detail">拉開胸小肌；兩側都做。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/TrQSJXYxAO0?start=125&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 壁虎伸展"><img src="https://i.ytimg.com/vi/TrQSJXYxAO0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 2:05–4:05</span></button><h4>壁虎伸展</h4><p class="detail">前鋸肌、後鋸肌。雙手靠牆，呼吸，保持接觸。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/TrQSJXYxAO0?start=250&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 單側側旋翻肘"><img src="https://i.ytimg.com/vi/TrQSJXYxAO0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 4:10–7:30</span></button><h4>單側側旋翻肘</h4><p class="detail">拉開胸小肌；兩側都做。</p></div>
 </article>
 <article>
 <h3>沉浸式第2期 · 畫面係練背</h3>
 <p class="cap">YouTube 標題寫臀腿，議程係功能性訓練—背部訓練。之後先做悍馬俯身划船（11:41）。整段 overlay 係熱身；議程：激活背部和肩胛，為正式訓練建立發力感。</p>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/vZQU1WH451M?start=410&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 坐姿抬臂 + 呼吸（膈肌）"><img src="https://i.ytimg.com/vi/vZQU1WH451M/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 6:50–8:31</span></button><h4>坐姿抬臂 + 呼吸（膈肌）</h4><p class="detail">平凳，無負重。口頭「抬起來第一組」。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/vZQU1WH451M?start=560&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 肩胛功能 + 小臂綠色彈力圈旋轉放鬆"><img src="https://i.ytimg.com/vi/vZQU1WH451M/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 9:20–11:11</span></button><h4>肩胛功能 + 小臂綠色彈力圈旋轉放鬆</h4><p class="detail">彈力圈纏小臂，正反向轉。口頭「先放鬆兩組再開始」。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/vZQU1WH451M?start=410&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 坐姿抬臂 + 呼吸（膈肌）"><img src="https://i.ytimg.com/vi/vZQU1WH451M/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 6:50–8:31</span></button><h4>坐姿抬臂 + 呼吸（膈肌）</h4><p class="detail">平凳，無負重。口頭「抬起來第一組」。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/vZQU1WH451M?start=560&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 肩胛功能 + 小臂綠色彈力圈旋轉放鬆"><img src="https://i.ytimg.com/vi/vZQU1WH451M/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 9:20–11:11</span></button><h4>肩胛功能 + 小臂綠色彈力圈旋轉放鬆</h4><p class="detail">彈力圈纏小臂，正反向轉。口頭「先放鬆兩組再開始」。</p></div>
 </article>
 </section>
 <section id="shoulders" class="part">
@@ -149,18 +160,18 @@
 <article>
 <h3>地獄級肩部 · 第3期</h3>
 <p class="cap">之後先做研儿式繩索肩外旋（9:15）。金研儿教。之後兩個俯身動作用同一塊墊、額頭頂瑜伽磚，再加淺藍色啞鈴。</p>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=75&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 研儿式站姿招財貓"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 1:15–2:20</span></button><h4>研儿式站姿招財貓</h4><p class="detail">靠牆，高肘拳頭位。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=150&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 研儿式W式肩外旋"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 2:30–5:21</span></button><h4>研儿式W式肩外旋</h4><p class="detail">盡量唔好斜方代償；「想把佢練寬」。口頭「嚟4」。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=335&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 研儿式俯身肩外旋"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 5:35–6:10</span></button><h4>研儿式俯身肩外旋</h4><p class="detail">overlay 喺 8:21 再出現。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=391&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 研儿式俯身肩外展內收"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 6:31–9:14</span></button><h4>研儿式俯身肩外展內收</h4><p class="detail">口頭「嚟2」。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=75&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 研儿式站姿招財貓"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 1:15–2:20</span></button><h4>研儿式站姿招財貓</h4><p class="detail">靠牆，高肘拳頭位。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=150&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 研儿式W式肩外旋"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 2:30–5:21</span></button><h4>研儿式W式肩外旋</h4><p class="detail">盡量唔好斜方代償；「想把佢練寬」。口頭「嚟4」。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=335&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 研儿式俯身肩外旋"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 5:35–6:10</span></button><h4>研儿式俯身肩外旋</h4><p class="detail">overlay 喺 8:21 再出現。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=391&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 研儿式俯身肩外展內收"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 6:31–9:14</span></button><h4>研儿式俯身肩外展內收</h4><p class="detail">口頭「嚟2」。</p></div>
 </article>
 <article>
 <h3>《求學系列》四分化肩</h3>
 <p class="cap">熱身 2:40–19:00；之後先做反身飛鳥（19:16）。教者係粗人同一位未具名、著灰背心嘅奧賽選手，唔係金研儿。議程：激活肩關節靈活度，強化肩胛穩定。組數次數無明確規定。</p>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=160&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 站立釋放肩關節活動度"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 2:40–4:35</span></button><h4>站立釋放肩關節活動度</h4><p class="detail">後伸或將肩胛骨向後翻。活動度唔夠容易肩峰撞擊卡壓。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=289&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 上斜凳俯臥／跪姿外展"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 4:49–9:30</span></button><h4>上斜凳俯臥／跪姿外展</h4><p class="detail">可用細啞鈴或礦泉水瓶。點名菱形肌、YTW（9:00）同肩袖（9:30）。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=740&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 站姿肩胛前引後縮"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 約12:20–15:19</span></button><h4>站姿肩胛前引後縮</h4><p class="detail">「肌腹拉長就係一個點唔郁」。</p></div>
-<div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=940&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"><button type="button" class="poster" aria-label="播放 再俯臥：後背搵天花板 + 肩胛前引後縮"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 15:40–16:59</span></button><h4>再俯臥：後背搵天花板 + 肩胛前引後縮</h4><p class="detail">讓肩胛骨向外貼合胸廓。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=160&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 站立釋放肩關節活動度"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 2:40–4:35</span></button><h4>站立釋放肩關節活動度</h4><p class="detail">後伸或將肩胛骨向後翻。活動度唔夠容易肩峰撞擊卡壓。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=289&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 上斜凳俯臥／跪姿外展"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 4:49–9:30</span></button><h4>上斜凳俯臥／跪姿外展</h4><p class="detail">可用細啞鈴或礦泉水瓶。點名菱形肌、YTW（9:00）同肩袖（9:30）。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=740&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 站姿肩胛前引後縮"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 約12:20–15:19</span></button><h4>站姿肩胛前引後縮</h4><p class="detail">「肌腹拉長就係一個點唔郁」。</p></div>
+<div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=940&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 再俯臥：後背搵天花板 + 肩胛前引後縮"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 15:40–16:59</span></button><h4>再俯臥：後背搵天花板 + 肩胛前引後縮</h4><p class="detail">讓肩胛骨向外貼合胸廓。</p></div>
 </article>
 </section>
   <footer>Made by Grok Bot on 4 Dec 2026. 動作同用語來自粗人力量矩阵營養學的公開片，只摘指定的熱身同體態調整時段。播放用 YouTube Privacy Enhanced Mode。</footer>
@@ -172,7 +183,19 @@
         var src = move.getAttribute("data-src");
         var frame = document.createElement("div");
         frame.className = "frame";
-        frame.innerHTML = '<iframe src="' + src + '&autoplay=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen playsinline referrerpolicy="strict-origin-when-cross-origin" title="YouTube"></iframe>';
+        var iframe = document.createElement("iframe");
+        iframe.setAttribute("src", src + "&autoplay=1");
+        iframe.setAttribute("allow", "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture");
+        iframe.setAttribute("sandbox", "allow-scripts allow-same-origin allow-presentation");
+        iframe.setAttribute("playsinline", "");
+        iframe.setAttribute("webkit-playsinline", "");
+        iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        iframe.setAttribute("title", "YouTube");
+        var shield = document.createElement("span");
+        shield.className = "yt-shield yt-shield-top";
+        shield.setAttribute("aria-hidden", "true");
+        frame.appendChild(iframe);
+        frame.appendChild(shield);
         btn.replaceWith(frame);
       });
     });
