@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="肩 · 金研儿熱身跟練">
+  <meta name="theme-color" content="#111111">
+  <title>肩 · 金研儿熱身跟練</title>
+  <style>
+:root {
+      color-scheme: dark;
+      --bg: #111111;
+      --fg: #f4f4f5;
+      --muted: #a1a1aa;
+      --line: #27272a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 17px/1.5 -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans CJK TC", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      padding: 0 0 calc(24px + env(safe-area-inset-bottom));
+    }
+    header {
+      padding: 16px 20px 8px;
+      padding-top: calc(16px + env(safe-area-inset-top));
+    }
+    h1 { font-size: 1.5rem; font-weight: 700; margin: 0; letter-spacing: 0.02em; }
+    h1 a { color: inherit; text-decoration: none; }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: flex;
+      gap: 8px;
+      padding: 10px 20px;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    nav a {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      color: var(--fg);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 10px;
+      font-weight: 600;
+    }
+    nav a.on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+    main { padding: 8px 20px 16px; }
+    h3 { font-size: 1rem; margin: 18px 0 12px; color: var(--muted); font-weight: 600; }
+    .move { margin: 0 0 22px; }
+    h4 { margin: 10px 0 0; font-size: 1.02rem; }
+    .poster, .frame {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      padding: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #000;
+    }
+    .poster img { width: 100%; height: 100%; object-fit: cover; opacity: 0.85; }
+    .poster .play {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(0,0,0,0.72);
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    iframe { width: 100%; height: 100%; border: 0; }
+    .yt-shield { position: absolute; z-index: 2; background: transparent; }
+    .yt-shield-top { left: 0; right: 0; top: 0; height: 56px; }
+    .home { padding: 12px 20px 24px; display: flex; flex-direction: column; gap: 12px; }
+    .home a {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      color: var(--fg);
+      background: #1a1a1a;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px 16px;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><a href="index.html">肩</a></h1>
+  </header>
+  <nav>
+    <a href="legs.html">腿</a>
+    <a href="back.html">背</a>
+    <a href="shoulders.html" class="on" aria-current="page">肩</a>
+  </nav>
+  <main>
+    <h3>金研儿</h3>
+    <div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=75&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 研儿式站姿招財貓"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 1:15–2:20</span></button><h4>研儿式站姿招財貓</h4></div>
+    <div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=150&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 研儿式W式肩外旋"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 2:30–5:21</span></button><h4>研儿式W式肩外旋</h4></div>
+    <div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=335&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 研儿式俯身肩外旋"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 5:35–6:10</span></button><h4>研儿式俯身肩外旋</h4></div>
+    <div class="move" data-src="https://www.youtube-nocookie.com/embed/-KHOH7fukbo?start=391&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 研儿式俯身肩外展內收"><img src="https://i.ytimg.com/vi/-KHOH7fukbo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 6:31–9:14</span></button><h4>研儿式俯身肩外展內收</h4></div>
+    <h3>《求學系列》四分化肩</h3>
+    <div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=160&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 站立釋放肩關節活動度"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 2:40–4:35</span></button><h4>站立釋放肩關節活動度</h4></div>
+    <div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=289&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 上斜凳俯臥／跪姿外展"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 4:49–9:30</span></button><h4>上斜凳俯臥／跪姿外展</h4></div>
+    <div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=740&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 站姿肩胛前引後縮"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 約12:20–15:19</span></button><h4>站姿肩胛前引後縮</h4></div>
+    <div class="move" data-src="https://www.youtube-nocookie.com/embed/IXES8xCF2Xc?start=940&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;fs=0&amp;noapp=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fjasonthabc-ai.github.io"><button type="button" class="poster" aria-label="播放 再俯臥：後背搵天花板 + 肩胛前引後縮"><img src="https://i.ytimg.com/vi/IXES8xCF2Xc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play">播放 · 15:40–16:59</span></button><h4>再俯臥：後背搵天花板 + 肩胛前引後縮</h4></div>
+  </main>
+  <script>
+document.querySelectorAll(".move").forEach(function (move) {
+      var btn = move.querySelector(".poster");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var src = move.getAttribute("data-src");
+        var frame = document.createElement("div");
+        frame.className = "frame";
+        var iframe = document.createElement("iframe");
+        iframe.setAttribute("src", src + "&autoplay=1");
+        iframe.setAttribute("allow", "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture");
+        iframe.setAttribute("sandbox", "allow-scripts allow-same-origin allow-presentation");
+        iframe.setAttribute("playsinline", "");
+        iframe.setAttribute("webkit-playsinline", "");
+        iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        iframe.setAttribute("title", "YouTube");
+        var shield = document.createElement("span");
+        shield.className = "yt-shield yt-shield-top";
+        shield.setAttribute("aria-hidden", "true");
+        frame.appendChild(iframe);
+        frame.appendChild(shield);
+        btn.replaceWith(frame);
+      });
+    });
+  </script>
+</body>
+</html>
